@@ -1,8 +1,4 @@
 <p align="center">
-  <img src="./entrega/mapa_clorinda.png" alt="Lámina de Clorinda: elevación, diferencia de radar y agua óptica, diciembre de 2026." width="100%" />
-</p>
-
-<p align="center">
   <img src="https://img.shields.io/badge/Python-3.11-1c1f24?style=flat-square" alt="Python 3.11" />
   <img src="https://img.shields.io/badge/QGIS-3.44-1c1f24?style=flat-square" alt="QGIS 3.44" />
   <img src="https://img.shields.io/badge/CRS-EPSG%3A5348-1c1f24?style=flat-square" alt="EPSG:5348" />
@@ -46,6 +42,14 @@ Cada sensor contesta una cosa distinta. Juntarlos sirve para no pedirle al mapa 
 | MNDWI, 13 de diciembre | Dónde hay agua | El índice positivo ocupa el 30,4 % de la franja del río, el 2,0 % de las rutas y el 0,1 % del ejido. |
 
 La defensa, en esta lámina, se activa en esa tabla. Quien corta una ruta o evacua un sector necesita saber si el agua medida está en el río o en el pueblo. En estas escenas está en la franja del río y afuera del ejido. La línea del municipio no es la orilla.
+
+<p align="center">
+  <img src="./entrega/mapa_clorinda.png" alt="Lámina de Clorinda. Elevación, diferencia de VV y MNDWI, con el municipio, los ríos y las rutas." width="100%" />
+</p>
+
+<p align="center">
+  <em>Lámina A3, escala 1:64.051. Los tres recuadros comparten extensión. El texto de la derecha es la lectura para el terreno.</em>
+</p>
 
 ## Qué incluye
 

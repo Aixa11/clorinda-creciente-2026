@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Si usás este estudio, citá el manuscrito y el repositorio."
+title: "Agua, relieve y tránsito en Clorinda durante la creciente de diciembre de 2026"
+authors:
+  - family-names: Benitez
+    given-names: Aixa
+year: 2026
+url: "https://github.com/Aixa11/clorinda-creciente-2026"
+license: MIT
+keywords:
+  - geomatica
+  - Sentinel-1
+  - Sentinel-2
+  - Copernicus DEM
+  - inundacion
+  - Clorinda

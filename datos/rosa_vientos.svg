@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280">
+  <rect x="2" y="2" width="276" height="276" rx="10" fill="#ffffff" stroke="#0c3054" stroke-width="4"/>
+  <g transform="translate(140,146)">
+    <circle r="92" fill="none" stroke="#0c3054" stroke-width="2.5"/>
+    <circle r="64" fill="none" stroke="#d5dee8" stroke-width="1.5"/>
+    <polygon points="0,-86 18,-16 0,-34 -18,-16" fill="#0c3054"/>
+    <polygon points="0,86 18,16 0,34 -18,16" fill="#b7c6d4" stroke="#0c3054" stroke-width="1"/>
+    <polygon points="86,0 16,-18 34,0 16,18" fill="#b7c6d4" stroke="#0c3054" stroke-width="1"/>
+    <polygon points="-86,0 -16,-18 -34,0 -16,18" fill="#b7c6d4" stroke="#0c3054" stroke-width="1"/>
+    <polygon points="54,-54 16,-6 6,-16" fill="#6d8498"/>
+    <polygon points="54,54 6,16 16,6" fill="#6d8498"/>
+    <polygon points="-54,54 -16,6 -6,16" fill="#6d8498"/>
+    <polygon points="-54,-54 -6,-16 -16,-6" fill="#6d8498"/>
+    <circle r="7" fill="#0c3054"/>
+    <circle r="3" fill="#ffffff"/>
+  </g>
+  <text x="140" y="34" text-anchor="middle" font-family="Arial" font-size="30" font-weight="700" fill="#0c3054">N</text>
+  <text x="140" y="268" text-anchor="middle" font-family="Arial" font-size="16" fill="#0c3054">S</text>
+  <text x="264" y="152" text-anchor="middle" font-family="Arial" font-size="16" fill="#0c3054">E</text>
+  <text x="16" y="152" text-anchor="middle" font-family="Arial" font-size="16" fill="#0c3054">O</text>
+</svg>

@@ -1,0 +1,452 @@
+{
+  "bbox": [
+    -57.77,
+    -25.33,
+    -57.67,
+    -25.26
+  ],
+  "sentinel1": [
+    {
+      "coleccion": "sentinel-1-rtc",
+      "id": "S1C_IW_GRDH_1SDV_20261212T092000_20261212T092025_010739_0157E5_rtc",
+      "fecha": "2026-12-12T09:20:13.099518Z",
+      "plataforma": "sentinel-1c",
+      "orbita": "descending",
+      "relativa": 141,
+      "absoluta": 10739,
+      "polarizaciones": [
+        "VV",
+        "VH"
+      ],
+      "producto": "S1C_IW_GRDH_1SDV_20261212T092000_20261212T092025_010739_0157E5_F01D",
+      "nube": null,
+      "tile": null
+    },
+    {
+      "coleccion": "sentinel-1-rtc",
+      "id": "S1C_IW_GRDH_1SDV_20261207T091200_20261207T091225_010666_015558_rtc",
+      "fecha": "2026-12-07T09:12:13.111088Z",
+      "plataforma": "sentinel-1c",
+      "orbita": "descending",
+      "relativa": 68,
+      "absoluta": 10666,
+      "polarizaciones": [
+        "VV",
+        "VH"
+      ],
+      "producto": "S1C_IW_GRDH_1SDV_20261207T091200_20261207T091225_010666_015558_1D6C",
+      "nube": null,
+      "tile": null
+    },
+    {
+      "coleccion": "sentinel-1-rtc",
+      "id": "S1C_IW_GRDH_1SDV_20261130T092001_20261130T092026_010564_01520B_rtc",
+      "fecha": "2026-11-30T09:20:13.698669Z",
+      "plataforma": "sentinel-1c",
+      "orbita": "descending",
+      "relativa": 141,
+      "absoluta": 10564,
+      "polarizaciones": [
+        "VV",
+        "VH"
+      ],
+      "producto": "S1C_IW_GRDH_1SDV_20261130T092001_20261130T092026_010564_01520B_5A53",
+      "nube": null,
+      "tile": null
+    },
+    {
+      "coleccion": "sentinel-1-rtc",
+      "id": "S1C_IW_GRDH_1SDV_20261125T091201_20261125T091226_010491_014F88_rtc",
+      "fecha": "2026-11-25T09:12:13.816760Z",
+      "plataforma": "sentinel-1c",
+      "orbita": "descending",
+      "relativa": 68,
+      "absoluta": 10491,
+      "polarizaciones": [
+        "VV",
+        "VH"
+      ],
+      "producto": "S1C_IW_GRDH_1SDV_20261125T091201_20261125T091226_010491_014F88_A901",
+      "nube": null,
+      "tile": null
+    },
+    {
+      "coleccion": "sentinel-1-rtc",
+      "id": "S1C_IW_GRDH_1SDV_20261118T092001_20261118T092026_010389_014C2C_rtc",
+      "fecha": "2026-11-18T09:20:14.240921Z",
+      "plataforma": "sentinel-1c",
+      "orbita": "descending",
+      "relativa": 141,
+      "absoluta": 10389,
+      "polarizaciones": [
+        "VV",
+        "VH"
+      ],
+      "producto": "S1C_IW_GRDH_1SDV_20261118T092001_20261118T092026_010389_014C2C_392E",
+      "nube": null,
+      "tile": null
+    },
+    {
+      "coleccion": "sentinel-1-rtc",
+      "id": "S1C_IW_GRDH_1SDV_20261113T091201_20261113T091226_010316_0149A9_rtc",
+      "fecha": "2026-11-13T09:12:14.052066Z",
+      "plataforma": "sentinel-1c",
+      "orbita": "descending",
+      "relativa": 68,
+      "absoluta": 10316,
+      "polarizaciones": [
+        "VV",
+        "VH"
+      ],
+      "producto": "S1C_IW_GRDH_1SDV_20261113T091201_20261113T091226_010316_0149A9_3139",
+      "nube": null,
+      "tile": null
+    },
+    {
+      "coleccion": "sentinel-1-rtc",
+      "id": "S1C_IW_GRDH_1SDV_20261106T092002_20261106T092027_010214_014658_rtc",
+      "fecha": "2026-11-06T09:20:14.641267Z",
+      "plataforma": "sentinel-1c",
+      "orbita": "descending",
+      "relativa": 141,
+      "absoluta": 10214,
+      "polarizaciones": [
+        "VV",
+        "VH"
+      ],
+      "producto": "S1C_IW_GRDH_1SDV_20261106T092002_20261106T092027_010214_014658_EEB6",
+      "nube": null,
+      "tile": null
+    },
+    {
+      "coleccion": "sentinel-1-rtc",
+      "id": "S1C_IW_GRDH_1SDV_20261101T091201_20261101T091226_010141_0143DC_rtc",
+      "fecha": "2026-11-01T09:12:14.443091Z",
+      "plataforma": "sentinel-1c",
+      "orbita": "descending",
+      "relativa": 68,
+      "absoluta": 10141,
+      "polarizaciones": [
+        "VV",
+        "VH"
+      ],
+      "producto": "S1C_IW_GRDH_1SDV_20261101T091201_20261101T091226_010141_0143DC_8744",
+      "nube": null,
+      "tile": null
+    }
+  ],
+  "sentinel2": [
+    {
+      "coleccion": "sentinel-2-l2a",
+      "id": "S2C_MSIL2A_20261213T134731_R024_T21JVN_20261213T165004",
+      "fecha": "2026-12-13T13:47:31.025000Z",
+      "plataforma": "sentinel-2c",
+      "orbita": "descending",
+      "relativa": 24,
+      "absoluta": null,
+      "polarizaciones": null,
+      "producto": null,
+      "nube": 0.003075,
+      "tile": null
+    },
+    {
+      "coleccion": "sentinel-2-l2a",
+      "id": "S2C_MSIL2A_20261213T134731_R024_T21JVM_20261213T165004",
+      "fecha": "2026-12-13T13:47:31.025000Z",
+      "plataforma": "sentinel-2c",
+      "orbita": "descending",
+      "relativa": 24,
+      "absoluta": null,
+      "polarizaciones": null,
+      "producto": null,
+      "nube": 1.027001,
+      "tile": null
+    },
+    {
+      "coleccion": "sentinel-2-l2a",
+      "id": "S2B_MSIL2A_20261211T135749_R067_T21JVN_20261211T192138",
+      "fecha": "2026-12-11T13:57:49.024000Z",
+      "plataforma": "sentinel-2b",
+      "orbita": "descending",
+      "relativa": 67,
+      "absoluta": null,
+      "polarizaciones": null,
+      "producto": null,
+      "nube": 100.0,
+      "tile": null
+    },
+    {
+      "coleccion": "sentinel-2-l2a",
+      "id": "S2B_MSIL2A_20261211T135749_R067_T21JVM_20261211T192138",
+      "fecha": "2026-12-11T13:57:49.024000Z",
+      "plataforma": "sentinel-2b",
+      "orbita": "descending",
+      "relativa": 67,
+      "absoluta": null,
+      "polarizaciones": null,
+      "producto": null,
+      "nube": 99.823552,
+      "tile": null
+    },
+    {
+      "coleccion": "sentinel-2-l2a",
+      "id": "S2B_MSIL2A_20261208T134729_R024_T21JVN_20261208T190031",
+      "fecha": "2026-12-08T13:47:29.024000Z",
+      "plataforma": "sentinel-2b",
+      "orbita": "descending",
+      "relativa": 24,
+      "absoluta": null,
+      "polarizaciones": null,
+      "producto": null,
+      "nube": 98.865771,
+      "tile": null
+    },
+    {
+      "coleccion": "sentinel-2-l2a",
+      "id": "S2B_MSIL2A_20261208T134729_R024_T21JVM_20261208T190031",
+      "fecha": "2026-12-08T13:47:29.024000Z",
+      "plataforma": "sentinel-2b",
+      "orbita": "descending",
+      "relativa": 24,
+      "absoluta": null,
+      "polarizaciones": null,
+      "producto": null,
+      "nube": 100.0,
+      "tile": null
+    },
+    {
+      "coleccion": "sentinel-2-l2a",
+      "id": "S2C_MSIL2A_20261206T135751_R067_T21JVN_20261206T172010",
+      "fecha": "2026-12-06T13:57:51.025000Z",
+      "plataforma": "sentinel-2c",
+      "orbita": "descending",
+      "relativa": 67,
+      "absoluta": null,
+      "polarizaciones": null,
+      "producto": null,
+      "nube": 99.997485,
+      "tile": null
+    },
+    {
+      "coleccion": "sentinel-2-l2a",
+      "id": "S2C_MSIL2A_20261206T135751_R067_T21JVM_20261206T172010",
+      "fecha": "2026-12-06T13:57:51.025000Z",
+      "plataforma": "sentinel-2c",
+      "orbita": "descending",
+      "relativa": 67,
+      "absoluta": null,
+      "polarizaciones": null,
+      "producto": null,
+      "nube": 99.837214,
+      "tile": null
+    },
+    {
+      "coleccion": "sentinel-2-l2a",
+      "id": "S2A_MSIL2A_20261205T135121_R024_T21JVN_20261205T200302",
+      "fecha": "2026-12-05T13:51:21.024000Z",
+      "plataforma": "sentinel-2a",
+      "orbita": "descending",
+      "relativa": 24,
+      "absoluta": null,
+      "polarizaciones": null,
+      "producto": null,
+      "nube": 99.04089,
+      "tile": null
+    },
+    {
+      "coleccion": "sentinel-2-l2a",
+      "id": "S2A_MSIL2A_20261205T135121_R024_T21JVM_20261205T200302",
+      "fecha": "2026-12-05T13:51:21.024000Z",
+      "plataforma": "sentinel-2a",
+      "orbita": "descending",
+      "relativa": 24,
+      "absoluta": null,
+      "polarizaciones": null,
+      "producto": null,
+      "nube": 74.594378,
+      "tile": null
+    },
+    {
+      "coleccion": "sentinel-2-l2a",
+      "id": "S2C_MSIL2A_20261203T134731_R024_T21JVN_20261203T165244",
+      "fecha": "2026-12-03T13:47:31.025000Z",
+      "plataforma": "sentinel-2c",
+      "orbita": "descending",
+      "relativa": 24,
+      "absoluta": null,
+      "polarizaciones": null,
+      "producto": null,
+      "nube": 82.206094,
+      "tile": null
+    },
+    {
+      "coleccion": "sentinel-2-l2a",
+      "id": "S2C_MSIL2A_20261203T134731_R024_T21JVM_20261203T165244",
+      "fecha": "2026-12-03T13:47:31.025000Z",
+      "plataforma": "sentinel-2c",
+      "orbita": "descending",
+      "relativa": 24,
+      "absoluta": null,
+      "polarizaciones": null,
+      "producto": null,
+      "nube": 61.443293,
+      "tile": null
+    },
+    {
+      "coleccion": "sentinel-2-l2a",
+      "id": "S2B_MSIL2A_20261201T135749_R067_T21JVN_20261201T191646",
+      "fecha": "2026-12-01T13:57:49.024000Z",
+      "plataforma": "sentinel-2b",
+      "orbita": "descending",
+      "relativa": 67,
+      "absoluta": null,
+      "polarizaciones": null,
+      "producto": null,
+      "nube": 92.066628,
+      "tile": null
+    },
+    {
+      "coleccion": "sentinel-2-l2a",
+      "id": "S2B_MSIL2A_20261201T135749_R067_T21JVM_20261201T191646",
+      "fecha": "2026-12-01T13:57:49.024000Z",
+      "plataforma": "sentinel-2b",
+      "orbita": "descending",
+      "relativa": 67,
+      "absoluta": null,
+      "polarizaciones": null,
+      "producto": null,
+      "nube": 99.669695,
+      "tile": null
+    },
+    {
+      "coleccion": "sentinel-2-l2a",
+      "id": "S2A_MSIL2A_20261128T140101_R067_T21JVN_20261128T201706",
+      "fecha": "2026-11-28T14:01:01.024000Z",
+      "plataforma": "Sentinel-2A",
+      "orbita": "descending",
+      "relativa": 67,
+      "absoluta": null,
+      "polarizaciones": null,
+      "producto": null,
+      "nube": 98.351163,
+      "tile": "21JVN"
+    },
+    {
+      "coleccion": "sentinel-2-l2a",
+      "id": "S2A_MSIL2A_20261128T140101_R067_T21JVM_20261128T201706",
+      "fecha": "2026-11-28T14:01:01.024000Z",
+      "plataforma": "Sentinel-2A",
+      "orbita": "descending",
+      "relativa": 67,
+      "absoluta": null,
+      "polarizaciones": null,
+      "producto": null,
+      "nube": 89.447737,
+      "tile": "21JVM"
+    },
+    {
+      "coleccion": "sentinel-2-l2a",
+      "id": "S2B_MSIL2A_20261128T134729_R024_T21JVN_20261128T190530",
+      "fecha": "2026-11-28T13:47:29.024000Z",
+      "plataforma": "Sentinel-2B",
+      "orbita": "descending",
+      "relativa": 24,
+      "absoluta": null,
+      "polarizaciones": null,
+      "producto": null,
+      "nube": 99.179679,
+      "tile": "21JVN"
+    },
+    {
+      "coleccion": "sentinel-2-l2a",
+      "id": "S2B_MSIL2A_20261128T134729_R024_T21JVM_20261128T190530",
+      "fecha": "2026-11-28T13:47:29.024000Z",
+      "plataforma": "Sentinel-2B",
+      "orbita": "descending",
+      "relativa": 24,
+      "absoluta": null,
+      "polarizaciones": null,
+      "producto": null,
+      "nube": 87.557441,
+      "tile": "21JVM"
+    },
+    {
+      "coleccion": "sentinel-2-l2a",
+      "id": "S2C_MSIL2A_20261126T135751_R067_T21JVN_20261126T171605",
+      "fecha": "2026-11-26T13:57:51.025000Z",
+      "plataforma": "Sentinel-2C",
+      "orbita": "descending",
+      "relativa": 67,
+      "absoluta": null,
+      "polarizaciones": null,
+      "producto": null,
+      "nube": 70.909846,
+      "tile": "21JVN"
+    },
+    {
+      "coleccion": "sentinel-2-l2a",
+      "id": "S2C_MSIL2A_20261126T135751_R067_T21JVM_20261126T171605",
+      "fecha": "2026-11-26T13:57:51.025000Z",
+      "plataforma": "Sentinel-2C",
+      "orbita": "descending",
+      "relativa": 67,
+      "absoluta": null,
+      "polarizaciones": null,
+      "producto": null,
+      "nube": 42.047128,
+      "tile": "21JVM"
+    },
+    {
+      "coleccion": "sentinel-2-l2a",
+      "id": "S2C_MSIL2A_20261123T134731_R024_T21JVN_20261123T170304",
+      "fecha": "2026-11-23T13:47:31.025000Z",
+      "plataforma": "Sentinel-2C",
+      "orbita": "descending",
+      "relativa": 24,
+      "absoluta": null,
+      "polarizaciones": null,
+      "producto": null,
+      "nube": 100.0,
+      "tile": "21JVN"
+    },
+    {
+      "coleccion": "sentinel-2-l2a",
+      "id": "S2C_MSIL2A_20261123T134731_R024_T21JVM_20261123T170304",
+      "fecha": "2026-11-23T13:47:31.025000Z",
+      "plataforma": "Sentinel-2C",
+      "orbita": "descending",
+      "relativa": 24,
+      "absoluta": null,
+      "polarizaciones": null,
+      "producto": null,
+      "nube": 99.468982,
+      "tile": "21JVM"
+    },
+    {
+      "coleccion": "sentinel-2-l2a",
+      "id": "S2B_MSIL2A_20261121T135749_R067_T21JVN_20261121T191649",
+      "fecha": "2026-11-21T13:57:49.024000Z",
+      "plataforma": "Sentinel-2B",
+      "orbita": "descending",
+      "relativa": 67,
+      "absoluta": null,
+      "polarizaciones": null,
+      "producto": null,
+      "nube": 98.972464,
+      "tile": "21JVN"
+    },
+    {
+      "coleccion": "sentinel-2-l2a",
+      "id": "S2B_MSIL2A_20261121T135749_R067_T21JVM_20261121T191649",
+      "fecha": "2026-11-21T13:57:49.024000Z",
+      "plataforma": "Sentinel-2B",
+      "orbita": "descending",
+      "relativa": 67,
+      "absoluta": null,
+      "polarizaciones": null,
+      "producto": null,
+      "nube": 93.005967,
+      "tile": "21JVM"
+    }
+  ]
+}

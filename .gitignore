@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.aux.xml
+.DS_Store
+
+# El tile crudo se vuelve a bajar. Ver codigo/buscar_datos.py.
+datos/Copernicus_*.tif
+datos/naturalearth/

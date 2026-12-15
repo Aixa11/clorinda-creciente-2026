@@ -1,0 +1,7 @@
+Nota técnica y lámina de la creciente de Clorinda, diciembre de 2026.
+Autora: Aixa Benitez.
+
+La explicación del estudio, la reproducción y las licencias están en el README de la carpeta raíz.
+El artículo está en docs/benitez-2026-clorinda.md.
+
+Este material no es la entrega del trabajo final de la diplomatura.

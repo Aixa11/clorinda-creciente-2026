@@ -114,23 +114,29 @@ Antes de correr `rasterio` en Windows, `PROJ_LIB` tiene que apuntar al `proj_dat
 
 ## Fórmulas que usa el cálculo
 
-Potencia lineal del radar a decibelios, y diferencia de la pareja:
+Potencia lineal del radar, en decibelios. Solo entra el gamma0 mayor que cero.
 
-\[
-VV_{\mathrm{dB}} = 10 \log_{10}(\gamma^{0}), \qquad \Delta VV = VV_{\mathrm{7\,dic}} - VV_{\mathrm{25\,nov}}.
-\]
+$$
+VV_{dB} = 10 \log_{10}(\gamma^0)
+$$
 
-Pendiente sobre la grilla de 30 m, informada en grados:
+Diferencia de la pareja. Un valor negativo es una bajada del retorno.
 
-\[
-s = \arctan\left(\sqrt{\left(\frac{\partial z}{\partial x}\right)^{2} + \left(\frac{\partial z}{\partial y}\right)^{2}}\right).
-\]
+$$
+\Delta VV = VV_{7\,dic} - VV_{25\,nov}
+$$
 
-Agua óptica, índice de Xu (2006):
+Pendiente sobre la grilla de 30 m. El resultado se informa en grados.
 
-\[
-\mathrm{MNDWI} = \frac{B_{03} - B_{11}}{B_{03} + B_{11}}.
-\]
+$$
+s = \arctan\left(\sqrt{\left(\frac{\partial z}{\partial x}\right)^2 + \left(\frac{\partial z}{\partial y}\right)^2}\right)
+$$
+
+Agua óptica, índice de Xu (2006). El signo positivo es agua abierta.
+
+$$
+MNDWI = \frac{B_{03} - B_{11}}{B_{03} + B_{11}}
+$$
 
 El desarrollo, las máscaras y el umbral de −2,69 dB están en el [artículo](docs/benitez-2026-clorinda.md).
 

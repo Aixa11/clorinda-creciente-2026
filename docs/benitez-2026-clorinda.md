@@ -28,9 +28,9 @@ El ejido es el polígono de OpenStreetMap correspondiente a la relación 3305974
 
 El recuadro de trabajo es
 
-\[
-[-57{,}77;\ -57{,}67]\ \text{de longitud},\quad [-25{,}33;\ -25{,}26]\ \text{de latitud}.
-\]
+$$
+[-57.77,\ -57.67]\ \text{de longitud}, \qquad [-25.33,\ -25.26]\ \text{de latitud}.
+$$
 
 Lo amplié hacia el este del ejido para que el río entre en la ventana. Sobre los cursos marcados como río calculé una franja de 200 m a cada lado. Sobre las vías `primary`, `secondary` y `trunk` calculé un ancho de lectura de 40 m. Los dos anchos son una regla de muestreo. No son la línea de ribera ni el dominio de una ruta.
 
@@ -80,25 +80,25 @@ El municipio sale de OpenStreetMap, relación 3305974. Los ríos y las rutas sal
 
 El gamma0 RTC llega en potencia lineal. Lo pasé a decibelios solo donde el valor es positivo:
 
-\[
-VV_{\mathrm{dB}} = 10 \log_{10}(\gamma^{0}).
-\]
+$$
+VV_{dB} = 10 \log_{10}(\gamma^0)
+$$
 
 La diferencia de la pareja, en decibelios, es
 
-\[
-\Delta VV = VV_{\mathrm{7\,dic}} - VV_{\mathrm{25\,nov}}.
-\]
+$$
+\Delta VV = VV_{7\,dic} - VV_{25\,nov}
+$$
 
 Un valor negativo es una bajada del retorno. Las medianas y los percentiles salen de este ráster, sin filtro. Para la lámina apliqué una mediana móvil de 5×5, y ese archivo se llama `vv_diferencia_lectura_db.tif`. No entra en las tablas.
 
 ### 4.2. Pendiente
 
-Sobre la grilla de 30 m calculé la pendiente con el gradiente numérico. Si \(z\) es la elevación y \(h = 30\,\mathrm{m}\),
+Sobre la grilla de 30 m calculé la pendiente con el gradiente numérico. Si $z$ es la elevación y $h = 30\ \mathrm{m}$,
 
-\[
-s = \arctan\left(\sqrt{\left(\frac{\partial z}{\partial x}\right)^{2} + \left(\frac{\partial z}{\partial y}\right)^{2}}\right),
-\]
+$$
+s = \arctan\left(\sqrt{\left(\frac{\partial z}{\partial x}\right)^2 + \left(\frac{\partial z}{\partial y}\right)^2}\right)
+$$
 
 y el valor que informo está en grados. Los píxeles sin dato no entran en la mediana. Para calcular el gradiente rellené esos huecos con la mediana de la ventana, y después los volví a enmascarar.
 
@@ -106,27 +106,27 @@ y el valor que informo está en grados. Los píxeles sin dato no entran en la me
 
 Usé el índice de diferencia normalizada modificada de Xu (2006), con el verde y el infrarrojo de onda corta:
 
-\[
-\mathrm{MNDWI} = \frac{B_{03} - B_{11}}{B_{03} + B_{11}}.
-\]
+$$
+MNDWI = \frac{B_{03} - B_{11}}{B_{03} + B_{11}}
+$$
 
-Xu asocia el signo positivo al agua abierta. Conté como agua óptica los píxeles con \(\mathrm{MNDWI} > 0\). Antes puse en sin dato las clases SCL 0, 1, 3, 8, 9 y 10: sin dato, saturación, sombra, nube media, nube alta y cirrus. La clase 6, que la clasificación de escena reserva para agua, la conté aparte, como control, no como sustituto del índice.
+Xu asocia el signo positivo al agua abierta. Conté como agua óptica los píxeles con $MNDWI > 0$. Antes puse en sin dato las clases SCL 0, 1, 3, 8, 9 y 10: sin dato, saturación, sombra, nube media, nube alta y cirrus. La clase 6, que la clasificación de escena reserva para agua, la conté aparte, como control, no como sustituto del índice.
 
 B11 va a 20 m. Lo llevé a la grilla de 10 m del radar con remuestreo bilineal. La SCL, con el vecino más próximo, para no inventar clases intermedias.
 
 ### 4.4. Estadística por zona
 
-En cada zona informo la mediana y los percentiles 25 y 75. La mediana evita que un píxel de speckle corra el número. El rango intercuartil del ejido en \(\Delta VV\) es
+En cada zona informo la mediana y los percentiles 25 y 75. La mediana evita que un píxel de speckle corra el número. El rango intercuartil del ejido en $\Delta VV$ es
 
-\[
-\mathrm{IQR}_{\mathrm{ejido}} = P_{75} - P_{25} = 2{,}69\,\mathrm{dB}.
-\]
+$$
+IQR_{ejido} = P_{75} - P_{25} = 2.69\ \mathrm{dB}
+$$
 
 Con esa magnitud marqué una bajada fuerte: un píxel cuenta si
 
-\[
-\Delta VV < -\max(\mathrm{IQR}_{\mathrm{ejido}},\ 1\,\mathrm{dB}).
-\]
+$$
+\Delta VV < -\max(IQR_{ejido},\ 1\ \mathrm{dB})
+$$
 
 El piso de 1 dB evita un umbral nulo si una zona no varía. Acá mandó el rango del ejido, y el umbral quedó en −2,69 dB. Es una regla de lectura contra la variación interna del pueblo. No es un umbral físico de agua.
 
